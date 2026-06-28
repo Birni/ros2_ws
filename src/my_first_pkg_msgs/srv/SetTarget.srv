@@ -1,0 +1,6 @@
+# SetTarget.srv — Request
+float32 desired_celsius
+---
+# Response
+bool success
+string message
